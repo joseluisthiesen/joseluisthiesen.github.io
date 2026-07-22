@@ -1,8 +1,8 @@
 metadata:
-  last_updated: '2026-06-29'
+  last_updated: '2026-07-22'
 papers:
   63heX_4AAAAJ:0EnyYjriUFMC:
-    citations: 4
+    citations: 6
     title: Second-order computational homogenization for bridging poromechanical scales under large deformations
     year: '2025'
   63heX_4AAAAJ:8k81kl-MbHgC:
@@ -14,7 +14,7 @@ papers:
     title: A variational RVE-based multiscale poromechanical formulation applied to soft biological tissues under large deformations
     year: '2023'
   63heX_4AAAAJ:LkGwnXOMwfcC:
-    citations: 0
+    citations: 1
     title: The lower shear modulus of younger subjects can result in stronger Achilles tendons-an in silico analysis.
     year: '2024'
   63heX_4AAAAJ:YFjsv_pBGBYC:
@@ -34,7 +34,7 @@ papers:
     title: A second-order multiscale model for finite-strain poromechanics based on the method of multiscale virtual power
     year: '2024'
   63heX_4AAAAJ:ns9cj8rnVeAC:
-    citations: 0
+    citations: 1
     title: 'Towards hierarchical micropolar composites: A computational homogenization model of heterogeneous Cosserat media'
     year: '2026'
   63heX_4AAAAJ:qjMakFHDy7sC:
