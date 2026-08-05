@@ -1,14 +1,10 @@
 metadata:
-  last_updated: '2026-07-22'
+  last_updated: '2026-08-05'
 papers:
   63heX_4AAAAJ:0EnyYjriUFMC:
     citations: 6
     title: Second-order computational homogenization for bridging poromechanical scales under large deformations
     year: '2025'
-  63heX_4AAAAJ:8k81kl-MbHgC:
-    citations: 0
-    title: "Algoritmos e estrat\xE9gias de solu\xE7\xE3o em poroviscoelasticidade: um"
-    year: Unknown Year
   63heX_4AAAAJ:IjCSPb-OGe4C:
     citations: 13
     title: A variational RVE-based multiscale poromechanical formulation applied to soft biological tissues under large deformations
