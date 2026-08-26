@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-08-05'
+  last_updated: '2026-08-26'
 papers:
   63heX_4AAAAJ:0EnyYjriUFMC:
     citations: 6
@@ -46,6 +46,6 @@ papers:
     title: "An investigation of coupled solution algorithms for finite\u2010strain poroviscoelasticity applied to soft biological tissues"
     year: '2022'
   63heX_4AAAAJ:u5HHmVD_uO8C:
-    citations: 32
+    citations: 33
     title: Multiscale analysis for predicting the constitutive tensor effective coefficients of layered composites with micro and macro failures
     year: '2019'
