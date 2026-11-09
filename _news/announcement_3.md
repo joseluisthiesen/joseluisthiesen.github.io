@@ -3,8 +3,10 @@ layout: post
 date: 2026-06-23 00:00:00-0300
 inline: false
 related_posts: false
-title: "M.Sc. Opening — POSMEC/UFSC 2026.2 (applications close July 3)"
+title: "M.Sc. Opening — POSMEC/UFSC 2026.2 (closed)"
 ---
+
+> **This call is closed.** Applications ended on July 3, 2026. Prospective M.Sc. students interested in future calls are welcome to contact me.
 
 I am looking for a motivated **M.Sc. student** to join my research group in computational mechanics and biomechanics at UFSC. This position is associated with the official POSMEC selection process (Edital nº 02/2026) and is open to candidates with a background in Mechanical Engineering, Mathematics, Computer Science, Physics, or related fields.
 
@@ -15,7 +17,7 @@ I am looking for a motivated **M.Sc. student** to join my research group in comp
 - Multiscale methods for soft biological tissues
 - Orthopedic biomechanics and implant analysis
 
-**Application deadline:** July 3, 2026 — **applications are open now.**
+**Application deadline:** July 3, 2026.
 
 | Milestone | Date |
 |-----------|------|

@@ -1,9 +1,9 @@
 ---
 layout: post
-date: 2026-06-23 00:00:00-0300
+date: 2026-11-09 00:00:00-0300
 inline: false
 related_posts: false
-title: "Ph.D. Opening — POSMEC/UFSC 2026 (rolling admissions)"
+title: "Ph.D. Opening — POSMEC/UFSC (applications open until Nov 30)"
 ---
 
 I am looking for motivated **Ph.D. students** to join my research group in computational mechanics and biomechanics at UFSC. This position is associated with the official POSMEC selection process (Edital nº 11/2025) and is open to candidates holding a degree in Engineering, Mathematics, Computer Science, Physics, or related fields.
@@ -16,15 +16,11 @@ I am looking for motivated **Ph.D. students** to join my research group in compu
 - Micropolar (Cosserat) continuum mechanics
 - Orthopedic biomechanics and finite element analysis of implants
 
-**Rolling admissions:** the program accepts applications year-round through multiple windows. The current open window closes **July 10, 2026**.
+**Rolling admissions:** the program accepts applications year-round through multiple windows. The current open window closes **November 30, 2026**.
 
 | Window | Application period | Results |
 |--------|--------------------|---------|
-| Current (VI) | June 1 – **July 10, 2026** | July 28, 2026 |
-| VII | July 13 – Aug 31, 2026 | Sep 15, 2026 |
-| VIII | Sep 1 – Sep 25, 2026 | Oct 6, 2026 |
-| IX | Sep 28 – Oct 30, 2026 | Nov 17, 2026 |
-| X | Nov 3 – Nov 30, 2026 | Dec 15, 2026 |
+| Current (X) | Nov 3 – **Nov 30, 2026** | Dec 15, 2026 |
 | XI | Dec 1 – Dec 30, 2026 | Feb 2027 |
 
 **How to apply:**
