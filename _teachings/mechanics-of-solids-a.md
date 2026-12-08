@@ -4,7 +4,7 @@ title: Mechanics of Solids A
 description: Introduction to the mechanical behavior of deformable bodies using tools from Mechanics of Materials with a Continuum Mechanics perspective. Static, linear problems with homogeneous-isotropic materials.
 instructor: Prof. José Luís M. Thiesen
 year: 2027
-term: Spring
+term: 1st semester
 location: UFSC — defined in CAGR
 time: "Class A: Mon & Wed, 14:20–16:00 · Class B: Mon & Fri, 10:10–11:50"
 course_id: mechanics-of-solids-a
